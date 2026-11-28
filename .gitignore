@@ -222,3 +222,7 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 z-notes/
+
+# Secretos: ignorar cualquier variante de .env, menos la plantilla
+.env.*
+!.env.example
